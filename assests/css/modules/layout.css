@@ -1,0 +1,15 @@
+/* layout.css */
+
+/* Main Layout Wrapper (1512px) */
+.layout-container {
+    max-width: 1512px;
+    margin: 0 auto;
+  
+}
+
+.container {
+    max-width: 1364px;
+   margin: 0 auto;
+    
+}
+
