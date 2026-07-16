@@ -2,15 +2,18 @@
 @import url("./modules/layout.css");
 @import url("./modules/hero.css");
 @import url("./modules/header.css");
-
+@import url("./modules/footer.css");
+@import url("./modules/image-content-banner.css");
 
 body {
     margin: 0;
     padding: 0;
-    background-color: #000;
+    background-color: #fff;
     font-family: 'Andale Mono', monospace;
     -webkit-font-smoothing: antialiased;
 }
+
+
 
 /* ==========================
    Global Heading Styles
@@ -50,8 +53,7 @@ h3 {
     line-height: 35px;
 }
 
-/* H4 */
-h4 {
+p {
     color: #FFF;
     font-family: "Circular Std", sans-serif;
     font-size: 20px;

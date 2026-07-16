@@ -1,0 +1,163 @@
+/*=========================================
+Footer CTA
+=========================================*/
+
+.footer-cta{
+    background:#003A54;
+    position:relative;
+    overflow:hidden;
+    padding:100px 20px;
+}
+
+.footer-cta__wrapper{
+    position:relative;
+    margin:0 auto;
+    text-align:center;
+    width:100%;
+    z-index:2;
+}
+
+/*=========================================
+Top Intro
+=========================================*/
+
+.footer-cta__intro{
+
+    max-width:1343px;
+    margin:0 auto 60px;
+}
+
+
+
+/*=========================================
+Opening Hours
+=========================================*/
+
+.footer-cta__hours{
+
+    margin-bottom:60px;
+}
+
+
+
+
+.footer-cta__hours p{
+
+    margin:0;
+    line-height:45px;
+}
+
+/*=========================================
+Contact
+=========================================*/
+
+.footer-cta__contact{
+
+    margin-bottom:55px;
+}
+
+
+.footer-cta__contact p{
+
+    margin-bottom:12px;
+}
+
+.footer-cta__links{
+
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.footer-cta__links a{
+
+    color:#FFF;
+    font-size:20px;
+    text-decoration:underline;
+}
+
+/*=========================================
+Policy
+=========================================*/
+
+.footer-cta__policy{
+
+    margin-bottom:60px;
+}
+
+.footer-cta__policy>a{
+
+    color:#FFF;
+    display:inline-block;
+    margin-bottom:12px;
+    font-size:20px;
+    text-decoration:underline;
+}
+
+.footer-cta__policy p{
+
+    color:#FFF;
+    margin-bottom:18px;
+}
+
+.footer-cta__policy p a{
+
+    color:#FFF;
+    text-decoration:underline;
+}
+
+/*=========================================
+Social
+=========================================*/
+
+.footer-cta__social{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:28px;
+}
+
+.footer-cta__social span{
+
+    color:#FFF;
+    font-size:24px;
+}
+
+.footer-cta__social a img{
+
+    width:56px;
+    display:block;
+}
+
+/*=========================================
+Decorative Images
+=========================================*/
+
+.footer-cta__left-image,
+.footer-cta__right-image{
+
+    position:absolute;
+    width:478px;
+    z-index:-1;
+}
+
+.footer-cta__left-image{
+
+    left:-240px;
+    top:120px;
+}
+
+.footer-cta__right-image{
+
+    right:-240px;
+    top:230px;
+}
+
+.footer-cta__left-image img,
+.footer-cta__right-image img{
+
+    width:100%;
+    display:block;
+}
