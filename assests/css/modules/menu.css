@@ -1,0 +1,117 @@
+.menu-section{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   
+}
+
+.menu-column{
+    display:flex;
+    flex-direction:column;
+   
+}
+.menu-card{
+    position:relative;
+    overflow:hidden;
+    display:block;
+}
+
+.menu-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+}
+
+.menu-card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.menu-card:hover img{
+    transform:scale(1.05);
+}
+
+.menu-content{
+    position:absolute;
+    left:50%;
+    bottom:80px;
+    transform:translateX(-50%);
+    text-align:center;
+    color:#fff;
+    z-index:2;
+}
+
+.menu-content h1{
+    color:#FFFFFF;
+    margin-bottom:10px;
+    letter-spacing:3px;
+}
+
+.menu-content h3{
+     display: inline-block;
+   
+   
+    border-bottom:1px solid #fff;
+}
+
+
+.menu-card.large {
+    aspect-ratio: 785 / 1047;
+}
+
+.menu-card.small {
+    aspect-ratio: 788 / 598;
+}
+.menu-card.wide {
+    aspect-ratio: 784 / 450;
+}
+
+.menu-card--light .menu-content,
+.menu-card--light .menu-content h1,
+.menu-card--light .menu-content h3 {
+    color: #000;
+}
+
+.menu-card--light .menu-content h3 {
+    border-bottom: 1px solid #000;
+}
+.menu-card.has-label {
+    position: relative; /* Already in your code, but essential */
+}
+
+.menu-card.has-label {
+    position: relative; 
+}
+
+.menu-label {
+    position: absolute;
+    top: 30px; /* Adjust this to move it up or down */
+    left: 30px; /* Adjust this to move it left or right */
+    z-index: 10; /* Ensures it stays visible above the dark overlay */
+    /* Typography matching your snippet */
+    color: #FFF;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 1px; /* Adds a tiny bit of space between letters to match the photo */
+}
+@media (max-width: 768px) {
+
+    .menu-section {
+        grid-template-columns: 1fr;
+    }
+
+   
+
+    .menu-card.large,
+    .menu-card.small {
+        aspect-ratio: 4 / 3;
+    }
+
+    .menu-content {
+        bottom: 30px;
+    }
+}

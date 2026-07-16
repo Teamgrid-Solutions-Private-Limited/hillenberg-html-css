@@ -2,12 +2,15 @@
 @import url("./modules/layout.css");
 @import url("./modules/hero.css");
 @import url("./modules/header.css");
+@import url("./modules/menu.css");
+@import url("./modules/singlenews.css");
+
 
 
 body {
     margin: 0;
     padding: 0;
-    background-color: #000;
+   
     font-family: 'Andale Mono', monospace;
     -webkit-font-smoothing: antialiased;
 }
@@ -19,7 +22,7 @@ body {
 h1,
 h2,
 h3,
-h4 {
+p {
     margin: 0;
     text-align: center;
     font-style: normal;
@@ -28,7 +31,7 @@ h4 {
 /* H1 */
 h1 {
     color: #000;
-    font-size: 48px;
+    font-size: clamp(1rem, 0.3976rem + 2.7539vw, 48px);
     font-weight: 400;
     line-height: normal;
 }
@@ -36,7 +39,7 @@ h1 {
 /* H2 */
 h2 {
     color: #FFF;
-    font-size: 40px;
+    font-size: clamp(1rem, 0.5482rem + 2.0654vw, 40px);
     font-weight: 400;
     line-height: normal;
 }
@@ -44,17 +47,71 @@ h2 {
 /* H3 */
 h3 {
     color: #FFF;
-    font-family: "Circular Std", sans-serif;
-    font-size: 24px;
+    font-size: clamp(1rem, 0.8494rem + 0.6885vw, 24px);
     font-weight: 450;
     line-height: 35px;
 }
 
-/* H4 */
-h4 {
+/* paragraph */
+p {
     color: #FFF;
-    font-family: "Circular Std", sans-serif;
-    font-size: 20px;
+    font-size: clamp(0.75rem, 0.5994rem + 0.6885vw, 20px);
     font-weight: 450;
     line-height: normal;
+}
+
+/* //global button  */
+/* Common Button */
+.btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #EB6209;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #EB6209;
+    overflow: hidden;
+}
+
+.btn p,
+.btn h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    color: #fff;
+    transition: color .35s ease;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #fff;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform .35s ease;
+    z-index: 1;
+}
+
+.btn:hover::before {
+    transform: scaleY(1);
+}
+
+.btn:hover p,
+.btn:hover h3 {
+    color: #EB6209;
+}
+
+/* Small button */
+.book-btn {
+    width: 130px;
+    height: 31px;
+}
+
+/* Large button */
+.book-table-btn {
+    width: 196.8px;
+    height: 54px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.5);
 }

@@ -6,7 +6,10 @@
     margin: 0 auto;
   
 }
-
+.main-wrapper{
+     max-width: 1724px;
+            margin: 0 auto;
+}
 .container {
     max-width: 1364px;
    margin: 0 auto;

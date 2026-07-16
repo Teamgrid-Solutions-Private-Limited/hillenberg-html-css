@@ -1,33 +1,60 @@
-
-/* Hero Content Decoration */
-.hero-overlay {
+/* .hero-overlay {
     background: rgba(0, 0, 0, 0.35);
+} */
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    background: 
+        rgba(0, 0, 0, 0.35);
+    background-position: center, -0.255px -44.156px;
+    background-size: auto, 100% 109.698%;
+    background-repeat: no-repeat;
+}
+/* Hero Section Structural Layout */
+.hero-container {
+    position: relative;
+    min-height: 919px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-/* Direct style formatting for the h1 header */
-.hero-content h1 {
-    color: #ffffff;
-    font-size: 38px;
-    font-weight: normal;
-    letter-spacing: 4px;
+/* Direct styling for the classless img inside the hero container */
+.hero-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Direct style formatting for the h2 header */
+.hero-content h2 {
+    
     margin: 0 0 25px 0;
     text-transform: uppercase;
-    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+   
 }
 
-/* Direct style formatting for the main Hero button */
-.hero-content a {
-    background-color: #d35400;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 15px 40px;
-    font-size: 16px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-    transition: background 0.3s ease;
-}
-.hero-content a:hover {
-    background-color: #e67e22;
-}
+

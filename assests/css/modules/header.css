@@ -22,94 +22,44 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-   
+   width: 100%;
     padding: 0 20px;
 }
+
 
 .nav-container {
     display: flex;
     align-items: center;
     gap: 30px;
+   
 }
 
 .lang-switcher {
     display: flex;
     gap: 8px;
-    margin-left: 10px;
-}
-
-/* Hero Section Structural Layout */
-.hero-container {
-    position: relative;
-    height: 800px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
 }
 
-/* Direct styling for the classless img inside the hero container */
-.hero-container img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
+
+
+
+
+.logo-img {
+   max-width: 261px;
 }
 
-.hero-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 2;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 3;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-
-
-
-.logo-text {
-    font-size: 28px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    color: #ffffff;
-}
-
-/* Direct selector targeting structural navigation link tags */
 .nav-container a {
     color: #ffffff;
     text-decoration: none;
-    font-size: 14px;
+   
     letter-spacing: 1px;
 }
 
-/* Direct selector targeting the 7th link (Header CTA Button) specifically */
-.nav-container > a:nth-of-type(7) {
-    background-color: #d35400;
-    color: #ffffff;
-    padding: 10px 20px;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    display: inline-block;
-}
+
 
 /* Language selector direct styling overrides */
 .lang-switcher a {
-    font-size: 12px;
+    
     color: rgba(255,255,255,0.6);
     text-decoration: none;
 }
@@ -118,6 +68,103 @@
     font-weight: bold;
 }
 .lang-switcher span {
-    font-size: 12px;
+   
     color: rgba(255,255,255,0.4);
+}
+/* Hamburger hidden desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+   
+    cursor: pointer;
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .header-inner {
+        padding: 0 25px;
+    }
+
+    .nav-container {
+        gap: 18px;
+    }
+
+    
+
+    .logo-text img {
+        max-width: 200px;
+    }
+
+    .book-btn {
+        width: 110px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    /* Burger - Left */
+    .menu-toggle {
+        display: block;
+        order: 1;
+    }
+
+    /* Logo - Center */
+    .logo-text {
+        order: 2;
+        flex: 1;
+        text-align: center;
+    }
+
+    .logo-text img {
+        max-width: 170px;
+    }
+
+    /* Book button - Right */
+    .book-btn {
+        display: flex;
+        order: 3;
+        width: 76px;
+        height: 21px;
+    }
+
+    /* Hide language from header */
+    .header-inner > .lang-switcher {
+        display: none;
+    }
+
+    /* Mobile dropdown */
+    .nav-container {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #0b2239;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 30px 0;
+    }
+
+    .nav-container.active {
+        display: flex;
+    }
+
+    /* Language inside dropdown */
+    .nav-container .lang-switcher {
+        display: flex;
+        margin-top: 15px;
+    }
 }
