@@ -1,0 +1,263 @@
+.feature-menu {
+    background: #003A54;
+    padding: 90px 0;
+}
+ 
+.container > h1 {
+   color: #FFF;
+    margin-bottom: 70px;
+    text-transform: uppercase;
+}
+ 
+.feature-menu-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 632px;
+    gap: 70px;
+    align-items: center;
+}
+ 
+.feature-menu-content > h2 {
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+ 
+.feature-menu-content p {
+    color: #FFF;
+    text-align: justify;
+    font-family: "Circular Std", sans-serif;
+    font-size: 20px;
+    font-weight: 450;
+    line-height: normal;
+    letter-spacing: 1px;
+    margin-bottom: 38px;
+}
+ 
+.feature-menu-btn {
+    width: 196.734px;
+    height: 54px;
+    background: #EB6209;
+ 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+ 
+    color: #FFF;
+    text-decoration: none;
+    font-family: "Andale Mono", monospace;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 30px;
+ 
+    transition: .3s;
+}
+ 
+.feature-menu-btn:hover {
+    background: #d95a08;
+}
+ 
+.feature-menu-image {
+    width: 632px;
+    aspect-ratio: 629 / 839;
+    overflow: hidden;
+}
+ 
+.feature-menu-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+ 
+/* Responsive */
+ 
+/* ===============================
+   Large Desktop (1440px)
+================================= */
+@media (max-width: 1440px) {
+ 
+    .feature-menu-wrapper {
+        gap: 50px;
+    }
+ 
+    .feature-menu-image {
+        width: 560px;
+    }
+ 
+}
+ 
+/* ===============================
+   Laptop (1280px)
+================================= */
+@media (max-width: 1280px) {
+ 
+    .feature-menu {
+        padding: 80px 0;
+    }
+ 
+    .container > h1 {
+        
+        margin-bottom: 60px;
+    }
+ 
+    .feature-menu-content > h2 {
+       
+        margin-bottom: 30px;
+    }
+ 
+    .feature-menu-content p {
+        font-size: 18px;
+        letter-spacing: .8px;
+    }
+ 
+    .feature-menu-wrapper {
+        grid-template-columns: 1fr 500px;
+        gap: 40px;
+    }
+ 
+    .feature-menu-image {
+        width: 500px;
+    }
+ 
+}
+ 
+/* ===============================
+   Tablet Landscape (1024px)
+================================= */
+@media (max-width: 1024px) {
+ 
+    .feature-menu-wrapper {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+ 
+    .feature-menu-content {
+        order: 2;
+    }
+ 
+    .feature-menu-image {
+        order: 1;
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+ 
+    .container > h1 {
+        margin-bottom: 45px;
+    }
+ 
+}
+ 
+/* ===============================
+   Tablet (992px)
+================================= */
+@media (max-width: 992px) {
+ 
+    .feature-menu {
+        padding: 70px 0;
+    }
+ 
+   
+   
+    .feature-menu-content p {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 30px;
+    }
+ 
+}
+ 
+/* ===============================
+   Mobile Landscape (768px)
+================================= */
+@media (max-width: 768px) {
+ 
+    .feature-menu {
+        padding: 60px 0;
+    }
+ 
+    .container > h1 {
+        
+        margin-bottom: 35px;
+    }
+ 
+    .feature-menu-content > h2 {
+       
+        margin-bottom: 20px;
+        text-align: center;
+    }
+ 
+    .feature-menu-content p {
+        font-size: 16px;
+        line-height: 1.7;
+        letter-spacing: .5px;
+        margin-bottom: 25px;
+    }
+ 
+    .feature-menu-btn {
+        width: 180px;
+        height: 50px;
+        font-size: 20px;
+        margin: auto;
+        display: flex;
+    }
+ 
+}
+ 
+/* ===============================
+   Mobile (576px)
+================================= */
+@media (max-width: 576px) {
+ 
+    .feature-menu {
+        padding: 50px 0;
+    }
+ 
+   
+ 
+    .feature-menu-content p {
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: left;
+    }
+ 
+    .feature-menu-btn {
+        width: 170px;
+        height: 48px;
+        font-size: 18px;
+    }
+ 
+}
+ 
+/* ===============================
+   Small Mobile (480px)
+================================= */
+@media (max-width: 480px) {
+ 
+    .feature-menu {
+        padding: 40px 0;
+    }
+ 
+    .container > h1 {
+       
+        margin-bottom: 25px;
+    }
+ 
+    .feature-menu-content > h2 {
+       
+        text-align: center;
+    }
+ 
+    .feature-menu-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        letter-spacing: 0;
+        margin-bottom: 20px;
+    }
+ 
+    .feature-menu-btn {
+        width: 160px;
+        height: 46px;
+        font-size: 16px;
+    }
+ 
+}

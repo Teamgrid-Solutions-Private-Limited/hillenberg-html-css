@@ -1,128 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hillenberg</title>
     <link rel="stylesheet" href="https://use.typekit.net/byh4wcl.css" />
     <link rel="stylesheet" href="./assests/css/main.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-</head>
+  </head>
 
-<body>
-
+  <body>
     <div class="main">
+      <header class="header-container">
+        <div class="header-inner main-wrapper">
+          <button class="menu-toggle">☰</button>
+          <div class="logo-text">
+            <img src="./assests/img/hillberg-logo.svg" alt="Hillenberg Logo" />
+          </div>
 
-        <header class="header-container">
-            <div class="header-inner main-wrapper">
-                <button class="menu-toggle">
-                    ☰
-                </button>
-                <div class="logo-text">
-                    <img src="./assests/img/hillberg-logo.svg" alt="Hillenberg Logo" />
-                </div>
+          <nav class="nav-container">
+            <a href="#">
+              <p>Meny</p>
+            </a>
+            <a href="#">
+              <p>Dryck</p>
+            </a>
+            <a href="#">
+              <p>Cocktail</p>
+            </a>
+            <a href="#">
+              <p>Boka</p>
+            </a>
+            <a href="#">
+              <p>Kontakt</p>
+            </a>
+            <a href="#">
+              <p>Nyheter</p>
+            </a>
+          </nav>
 
-                <nav class="nav-container">
-                    <a href="#">
-                        <p>Meny</p>
-                    </a>
-                    <a href="#">
-                        <p>Dryck</p>
-                    </a>
-                    <a href="#">
-                        <p>Cocktail</p>
-                    </a>
-                    <a href="#">
-                        <p>Boka</p>
-                    </a>
-                    <a href="#">
-                        <p>Kontakt</p>
-                    </a>
-                    <a href="#">
-                        <p>Nyheter</p>
-                    </a>
-                </nav>
+          <a href="#" class="btn book-btn">
+            <p>BOKA BORD</p>
+          </a>
 
-                <a href="#" class="btn book-btn">
-                    <p>BOKA BORD</p>
-                </a>
+          <div class="lang-switcher">
+            <p>
+              <a href="#">SV</a>
+              <span>/</span>
+              <a href="#">EN</a>
+            </p>
+          </div>
+        </div>
+      </header>
 
-                <div class="lang-switcher">
-                    <p> <a href="#">SV</a>
-                        <span>/</span>
-                        <a href="#">EN</a>
-                    </p>
-                </div>
+      <main class="hero-container">
+        <img
+          src="./assests/img/hero-bg.jpg"
+          alt="Hillenberg Restaurant Interior"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h2>VÄLKOMMEN TILL HILLENBERG</h2>
+          <a href="#" class="btn book-table-btn">
+            <h3>BOKA BORD</h3>
+          </a>
+        </div>
+      </main>
 
+      <section class="menu-section">
+        <div class="menu-column">
+          <a href="#" class="menu-card large has-label">
+            <div class="menu-label">Foto: Helén Pe</div>
+            <img
+              src="./assests/img/Torskrygg med smörbakad blomkål, gräslöksvelouté, grönt örtpulver13471 1.jpg"
+              alt=""
+            />
+            <div class="menu-content">
+              <h1>MIDDAGSMENY</h1>
+              <h3>Se menyn här</h3>
             </div>
-        </header>
-
-        <main class="hero-container">
-            <img src="./assests/img/hero-bg.jpg" alt="Hillenberg Restaurant Interior" />
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h2>VÄLKOMMEN TILL HILLENBERG</h2>
-                <a href="#" class="btn book-table-btn">
-                    <h3>BOKA BORD</h3>
-                </a>
+          </a>
+          <a href="#" class="menu-card small">
+            <img src="./assests/img/Hillenberg_2025_Ted_DSC0225 1.jpg" alt="" />
+            <div class="menu-content">
+              <h1>VINLISTA</h1>
+              <h3>Se listan här</h3>
             </div>
-        </main>
-
-        <section class="menu-section">
-            <div class="menu-column">
-
-                <a href="#" class="menu-card large has-label">
-                    <div class="menu-label">
-                Foto: Helén Pe
+          </a>
+          <a href="#" class="menu-card wide">
+            <img src="./assests/img/Hillenberg-713 1.jpg" alt="" />
+            <div class="menu-content">
+              <h1>COCKTAILLISTA</h1>
+              <h3>Se listan här</h3>
             </div>
-                    <img src="./assests/img/Torskrygg med smörbakad blomkål, gräslöksvelouté, grönt örtpulver13471 1.jpg"
-                        alt="">
-                    <div class="menu-content">
-                        <h1>MIDDAGSMENY</h1>
-                        <h3>Se menyn här</h3>
-                    </div>
-                </a>
-                <a href="#" class="menu-card small">
-                    <img src="./assests/img/Hillenberg_2025_Ted_DSC0225 1.jpg" alt="">
-                    <div class="menu-content">
-                        <h1>VINLISTA</h1>
-                        <h3>Se listan här</h3>
-                    </div>
-                </a>
-                <a href="#" class="menu-card wide">
-                    <img src="./assests/img/Hillenberg-713 1.jpg" alt="">
-                    <div class="menu-content">
-                        <h1>COCKTAILLISTA</h1>
-                        <h3>Se listan här</h3>
-                    </div>
-                </a>
-                
+          </a>
+        </div>
+        <div class="menu-column">
+          <a href="#" class="menu-card large menu-card--light">
+            <img
+              src="./assests/img/saffranspasta_scampi_vongole_11056  1.jpg"
+              alt=""
+            />
+            <div class="menu-content">
+              <h1>LUNCHMENY</h1>
+              <h3>Se menyn här</h3>
             </div>
-            <div class="menu-column">
-                <a href="#" class="menu-card large menu-card--light">
-                    <img src="./assests/img/saffranspasta_scampi_vongole_11056  1.jpg" alt="">
-                    <div class="menu-content">
-                        <h1>LUNCHMENY</h1>
-                        <h3>Se menyn här</h3>
-                    </div>
-                </a>
-                <a href="#" class="menu-card large">
-                    <img src="./assests/img/fiskbullar_13026 (kopia) 1.jpg" alt="">
-                    <div class="menu-content">
-                        <h1>BRUNCHMENY</h1>
-                        <h3>Se menyn här</h3>
-                    </div>
-                </a>
-
-
+          </a>
+          <a href="#" class="menu-card large">
+            <img src="./assests/img/fiskbullar_13026 (kopia) 1.jpg" alt="" />
+            <div class="menu-content">
+              <h1>BRUNCHMENY</h1>
+              <h3>Se menyn här</h3>
             </div>
-   
-    </section>
-
+          </a>
+        </div>
+      </section>
     </div>
-   <script src="assests/js/main.js"></script>
-</body>
-
+    <script src="assests/js/main.js"></script>
+  </body>
 </html>
